@@ -9,7 +9,7 @@ To develop an image classification model using Transfer Learning in PyTorch to c
 Kaggle Cats vs Dogs vs Pandas Dataset
 
 Dataset Link:
-https://www.kaggle.com/datasets/gpiosenka/cats-dogs-pandas-images
+https://www.kaggle.com/datasets/gpiosenka/cats-dogs-pandas-images 
 
 ## Model
 - Pre-trained Model: ResNet18
